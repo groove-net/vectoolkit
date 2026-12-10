@@ -15,6 +15,8 @@ LIB_DIR := lib
 NAME := vectoolkit
 TARGET := $(LIB_DIR)/lib$(NAME).a
 
+.DEFAULT_GOAL := all
+
 # -----------------------------
 # Sources & objects
 # -----------------------------
